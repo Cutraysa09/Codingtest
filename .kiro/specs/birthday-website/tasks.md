@@ -96,7 +96,7 @@ Implement a single `index.html` file using HTML5, Tailwind CSS (CDN), and Vanill
   - Verify dark mode color overrides produce sufficient contrast for all text and interactive elements using the dark pastel token values
   - _Requirements: 1.5, 4.4, 4.5_
 
-- [-] 11. Final checkpoint — Ensure all tests pass
+- [x] 11. Final checkpoint — Ensure all tests pass
   - Ensure all tests pass, ask the user if questions arise.
 
 ## Notes
